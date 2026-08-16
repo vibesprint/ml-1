@@ -1,0 +1,9 @@
+bin
+lib
+lib64
+etc
+kaggle_datasets
+share
+.ipynb_checkpoints
+*.dump
+datasets
